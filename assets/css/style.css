@@ -14,12 +14,12 @@
     --text-primary: #9b9fd6;
     --text-color: #dedbd5;
     --bg-color: #212733;
-    --tag-color: #5a5d64;
+    --tag-color: #b5b7d8;
     --code-bg-color: #272822;
     --code-text-color: #f2f4f8;
     --icon-color: rgb(213, 201, 201);
-    --link-color: #4d669e;
-    --link-visited-color: #784d9e;
+    --link-color: #6175a0;
+    --link-visited-color: #a567a4;
   }
 }
 
@@ -43,6 +43,10 @@ html {
   max-width: 110ch;
   margin: auto;
   padding: 3em 1em;
+}
+
+sup {
+  color: var(--text-primary);
 }
 
 h1,
@@ -249,6 +253,12 @@ img {
   display: flex;
   gap: 20px;
   align-items: center;
+  flex-wrap: wrap;
+}
+
+.hashtag {
+    display: inline-flex;
+    align-items: flex-start;
 }
 
 .secondary {

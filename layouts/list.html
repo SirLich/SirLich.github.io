@@ -16,7 +16,7 @@
 {{ range .Pages.GroupByDate "2006" }}
 <h2 class="year-title">{{ .Key }}</h2>
 <div class="shift-right">
-	{{ range .Pages.ByTitle }}
+	{{ range .Pages.ByDate.Reverse }}
 	{{partial "simple-post.html" .}}
 	{{end}}
 </div>
